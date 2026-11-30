@@ -27,7 +27,7 @@ decir: «Estuve ahí una vez».
 
 Pensamos estas cosas y luego un camino nos lleva a otro. Nunca regresamos.
 
-![description](
+![Playa de Santiago, Gomera, Islas Canarias, España](
   {{ 'assets/images/2026/11Puestas/DCL_6318.JPG' | relative_url }}
 )
 
@@ -63,7 +63,7 @@ es muy agradable. Es el encanto de la naturaleza salvaje. A mi alrededor hay
 océano azul y cielo azul en todas direcciones, dondequiera que mire. Tiene la
 cantidad justa de monotonía. Tiene la cantidad justa de variedad.
 
-![description](
+![El segundo puesto del sol](
   {{ 'assets/images/2026/11Puestas/DCL_6355.JPG' | relative_url }}
 )
 
@@ -91,7 +91,7 @@ grados a babor o a estribor de la popa. Con este viento soplando más o menos
 directamente hacia mi destino, tengo que hacer trasluchadas para zigzaguear a
 través de él. Es algo así como virar para navegar contra el viento.
 
-![description](
+![El tercer puesto del sol](
   {{ 'assets/images/2026/11Puestas/DCL_6361.JPG' | relative_url }}
 )
 
@@ -116,7 +116,7 @@ chiste». Es como fingir hacer una llamada a través de un continente mientras
 nos miramos unos a otros en el mar, con ese continente a un océano de
 distancia. La ironía me cautivó, de todos modos.
 
-![description](
+![Buque petrolero Eagle San Francisco](
   {{ 'assets/images/2026/11Puestas/DCL_6368.JPG' | relative_url }}
 )
 
@@ -177,7 +177,7 @@ distinta y el sonido del árabe un poco brusco para mis oídos. En mi mente —y
 casi seguro que esto ya no sea cierto, si es que alguna vez lo fue— es un lugar
 donde te cortan la mano si te pillan robando una fruta para comer.
 
-![description](
+![Quinto puesto del sol con ola](
   {{ 'assets/images/2026/11Puestas/DCL_6385.JPG' | relative_url }}
 )
 
@@ -202,7 +202,7 @@ navegar a toda velocidad. De todos modos, ya casi es hora de reducir las velas
 para pasar la noche. Con la vela de proa asegurada y una riza en la vela mayor,
 me preparo para disfrutar del atardecer.
 
-![description](
+![Quinto puesto del sol](
   {{ 'assets/images/2026/11Puestas/DCL_6388.JPG' | relative_url }}
 )
 
@@ -224,7 +224,7 @@ todos lados y salpicado de blanco. Parece infinito en todas direcciones, aunque
 no veo ningún barco cuando pasa a más de ocho millas náuticas de distancia.
 Cuido del barco mientras navego. He perdido la cuenta de los días.
 
-![description](
+![Sexto puesto del sol con bauprés](
   {{ 'assets/images/2026/11Puestas/DCL_6392.JPG' | relative_url }}
 )
 
@@ -239,7 +239,7 @@ Revisé los paneles solares con un amperímetro de pinza. El panel de babor no
 está produciendo corriente. Al desconectarlo y medir el voltaje, no da ninguna
 lectura. No está funcionando en absoluto.
 
-![description](
+![Sexto puesto del sol](
   {{ 'assets/images/2026/11Puestas/DCL_6402.JPG' | relative_url }}
 )
 
@@ -248,11 +248,11 @@ estaba poniendo. La luna ya se estaba levantando. De hecho, con la luna en fase
 creciente, no ha habido oscuridad desde hace un par de días. La luz del
 amanecer ha llegado mientras la luna se ponía.
 
-![description](
+![Salida de la luna](
   {{ 'assets/images/2026/11Puestas/DCL_6409.JPG' | relative_url }}
 )
 
-![description](
+![Salida de la luna con ola](
   {{ 'assets/images/2026/11Puestas/DCL_6406.JPG' | relative_url }}
 )
 
@@ -305,7 +305,7 @@ estuviera navegando contra el viento o incluso a través del viento. Este rumbo
 no está tan mal, navegando a favor del viento. Aunque Piloto Oso se ve un poco
 asustado.
 
-![description](
+![Septo puesto del sol con nubes](
   {{ 'assets/images/2026/11Puestas/DCL_6416.JPG' | relative_url }}
 )
 
@@ -338,7 +338,7 @@ una criatura fotoluminiscente, no una burbuja, tal vez algún tipo de medusa.
 Tendré que buscar en Internet más tarde para ver si existen las medusas
 fotoluminiscentes o alguna criatura más grande que brille.
 
-![description](
+![Septo puesto del sol](
   {{ 'assets/images/2026/11Puestas/DCL_6423.JPG' | relative_url }}
 )
 
@@ -366,7 +366,7 @@ la puesta de sol, decidí desplegar la vela de trinquete y quedarme a la deriva
 durante unas horas. Desplegar la vela de trinquete no es algo que haga todos
 los días. Fue bueno practicar.
 
-![description](
+![Octava puesta del sol con ola](
   {{ 'assets/images/2026/11Puestas/DCL_6432.JPG' | relative_url }}
 )
 
@@ -377,7 +377,7 @@ totalmente desproporcionado para la intensidad del viento. El barco se inclina
 casi lo suficiente como para que el boomkin toque el agua al bajar y levante la
 hélice fuera del agua al subir.
 
-![description](
+![Octava puesta del sol](
   {{ 'assets/images/2026/11Puestas/DCL_6440.JPG' | relative_url }}
 )
 
@@ -404,7 +404,7 @@ muy claro que había estado sufriendo un fuerte azote. De alguna manera, durante
 el azote, me había resignado a soportarlo. Se supone que estar a la deriva es
 cómodo. Con olas grandes y poco viento, no lo fue.
 
-![description](
+![Salida del sol](
   {{ 'assets/images/2026/11Puestas/DCL_6447.JPG' | relative_url }}
 )
 
@@ -424,7 +424,7 @@ arrastrándome demasiado río abajo y a favor del viento del puerto.
 A las siete y media de la mañana se divisa por primera vez Santo Antão y el
 Pico da Cruz. Se perfila vagamente, entre la bruma. ¡Tierra a la vista!
 
-![description](
+![Primera vista de la tierra. Isla Santo Antão y el Pico da Cruz, Cabo Verde](
   {{ 'assets/images/2026/11Puestas/DCL_6450.JPG' | relative_url }}
 )
 
@@ -442,7 +442,7 @@ Mindelo.
 A las nueve de la mañana hice el primer rizo en la vela mayor. A las diez
 menos cuarto he hecho un segundo rizo y asegurado la vela de proa.
 
-![description](
+![Isla São Vicente, Cabo Verde](
   {{ 'assets/images/2026/11Puestas/DCL_6478.JPG' | relative_url }}
 )
 
@@ -455,7 +455,7 @@ lado a otro frente a la playa de Pocitos, saliendo del Club Nautilus. Entré en
 el ritmo. Sí, pensé. Ahora es navegación costera. Voy a maniobrar para esquivar
 las rocas.
 
-![description](
+![Isla São Vicente, Cabo Verde](
   {{ 'assets/images/2026/11Puestas/DCL_6481.JPG' | relative_url }}
 )
 
@@ -467,18 +467,18 @@ otras. La siguiente trasluchada me lleva al puerto. De inmediato, con Punta
 João Ribeiro quedando a popa por el lado de babor, a barlovento, el viento se
 calma hasta volverse flojo y el mar se suaviza hasta quedar casi en calma.
 
-![description](
+![Ilhéu dos Pássaros, São Vicente, Cabo Verde](
   {{ 'assets/images/2026/11Puestas/DCL_6483.jpeg' | relative_url }}
 )
 
 Cinco minutos después de la una de la tarde estoy anclado en Puerto Grande,
 Mindelo, São Vicente, Cabo Verde. He navegado 980 millas náuticas (1764
 kilómetros) para recorrer la distancia ortodrómica de 796 millas náuticas (1432
-kilómetros). Empecé a la mitad del primer día y terminé a la mitad del noveno
+kilómetros). Empecé al medio del primer día y terminé al medio del noveno
 día. Según los cálculos, el tiempo de travesía es de ocho días completos más
 unas dos horas.
 
-![description](
+![Bahía Grande, Mindelo, São Vicente, Cabo Verde](
   {{ 'assets/images/2026/11Puestas/IMG_2430.jpeg' | relative_url }}
 )
 
