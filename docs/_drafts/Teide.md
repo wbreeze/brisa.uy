@@ -33,7 +33,7 @@ muy probable que estuvieran bombeando combustible para aviones a los tanques en
 tierra, justo al otro lado del aeropuerto. Estuvo bombeando todo el día y toda
 la noche. Al amanecer del día siguiente, soltó sus amarras y partió.
 
-![description](
+![Aeropuerto Tenerife al Sur Reina Sofía viste desde el mar](
   {{ 'assets/images/2026/11Teide/DCL_6263.JPG' | relative_url }}
 )
 
@@ -55,7 +55,7 @@ sería una cosa más que cargar y que ocuparía el espacio limitado a bordo del
 velero. Ya hay suficientes bidones de agua y de combustible amarrados a las
 barandillas.
 
-![description](
+![Los acantilados de Montaña Roja con gente tomando el sol junto al mar](
   {{ 'assets/images/2026/11Teide/DCL_6260.JPG' | relative_url }}
 )
 
@@ -73,7 +73,7 @@ noreste y del oleaje. Por la tarde, se calienta con el sol y queda protegida
 del viento. No faltan hombres gays desnudos. Están alineados al pie del
 acantilado, como pájaros, buscando parejas para divertirse.
 
-![description](
+![Las Galletas, Tenerife, España viste desde el mar](
   {{ 'assets/images/2026/11Teide/DCL_6266.JPG' | relative_url }}
 )
 
@@ -82,16 +82,17 @@ perfil de una montaña más pequeña con una cima alta, como un sombrero de bruj
 Los valles siempre tienen una pendiente hacia el mar debido al flujo de roca
 que los formó.
 
-![description](
+![Isla La Gomera, Tenerife sobre mar en calma al suroeste de Tenerife](
   {{ 'assets/images/2026/11Teide/DCL_6267.JPG' | relative_url }}
 )
 
-Sailing around Punta Salema at the southern tip of Tenerife the wind died
-completely and the sea calmed in the leeward shadow of the island with its tall
-terrain. Here too was the first view of Isla La Gomera. La Gomera es un circle
-con 25 kilometros de diametro, treinta kilometros a distancia.
+Mientras navegábamos por Punta Salema, en el extremo sur de Tenerife, el viento
+amainó por completo y el mar se calmó al abrigo de la isla, gracias a su
+relieve elevado. Desde allí también pudimos ver por primera vez la Isla de La
+Gomera. La Gomera es un círculo de 25 kilómetros de diámetro, a treinta
+kilómetros de distancia.
 
-![description](
+![Los Cristianos de Tenerife viste desde el mar](
   {{ 'assets/images/2026/11Teide/DCL_6281.JPG' | relative_url }}
 )
 
@@ -102,7 +103,7 @@ calma y sol, con un clima templado y muy agradable.
 Desde el puerto de Los Cristianos hay una gran oferta de cruceros de un día en
 enormes catamaranes o incluso en réplicas de barcos vikingos.
 
-![description](
+![Crucero turística de forma barco vikingo](
   {{ 'assets/images/2026/11Teide/DCL_6269.JPG' | relative_url }}
 )
 
@@ -123,11 +124,11 @@ en la playa que parecían llevar ya un tiempo allí. No sin industria. Cada
 mañana traían hielo y bebidas frías en hieleras, recorriendo kilómetros de
 senderos, de regreso a la playa para venderlas a los visitantes sedientos.
 
-![description](
+![Terreno viste por encima de Playa Hernandez, Tenerife](
   {{ 'assets/images/2026/11Teide/DCL_6270.JPG' | relative_url }}
 )
 
-![description](
+![El volcán Teide y sus alrededores al lado suroeste de Tenerife](
   {{ 'assets/images/2026/11Teide/DCL_6286.JPG' | relative_url }}
 )
 
@@ -146,7 +147,7 @@ Nosotros, aquí y ahora, en esta vida, esta civilización, este desarrollo de
 Internet y los teléfonos celulares, la corporación Meta y Google, no somos más
 que un fuego de paja. Somos un parpadeo en la vida de un hombre.
 
-![description](
+![Barranco de las Barandas, Tenerife](
   {{ 'assets/images/2026/11Teide/DCL_6292.JPG' | relative_url }}
 )
 
@@ -158,7 +159,7 @@ ebrios en la fiesta. ¿Qué será de nosotros?
 
 Pero luego parece que eso apenas importa. La vida, como dicen, es solo un sueño.
 
-![description](
+![Volcán Teide desde el mar entre Tenerife y La Gomera](
   {{ 'assets/images/2026/11Teide/DCL_6298.JPG' | relative_url }}
 )
 
@@ -167,7 +168,7 @@ para dominar todo el paisaje de la isla, incluyendo los complejos turísticos de
 mil habitaciones y cinco pisos y las ciudades que se extienden a lo largo de la
 costa.
 
-![description](
+![Goleta de cuatro mástiles Santa María Manuela](
   {{ 'assets/images/2026/11Teide/DCL_6304.JPG' | relative_url }}
 )
 
@@ -176,11 +177,11 @@ goleta de acero de cuatro mástiles, la Santa María Manuela, entraba en el
 Puerto de San Sebastián de La Gomera. Había estado amarrada junto al malecón
 del puerto de Santa Cruz de Tenerife.
 
-![description](
+![Acantilados de Punta Gorda al sureste de La Gomera, Islas Canarias, España](
   {{ 'assets/images/2026/11Teide/DCL_6309.JPG' | relative_url }}
 )
 
-![description](
+![Playa de la Guancha y sus alredederes por encima](
   {{ 'assets/images/2026/11Teide/DCL_6316.JPG' | relative_url }}
 )
 
