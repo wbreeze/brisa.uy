@@ -41,7 +41,7 @@ my longitude, 26°W.
 2026-12-17 00:00Z 05°35'N 26°38'W Single reef main and staysail with gentle
 breeze broad to port. 190°T 5kts. Scattered puffball cumulus. 1013mb.
 
-Metarea II forecast has ITCZ at 05°N 22°W to 02°N 36°W. My plot has it crossing
+Metarea II has ITCZ at 05°N 22°W to 02°N 36°W. My plot has it crossing
 my course at about 4°30'N.
 
 09:00Z 04°56'N 26°42'W Raised the yankee. Light air port quarter. 190°T 4kts.
@@ -87,6 +87,8 @@ Like a crazed mariner on methanphetamine flashing a signal lamp.
 2026-12-18 00:00Z 03°59'N 26°47'W Single reef main and staysail with light breeze
 broad to part. 3kts. Few cumulus, broken cirrostratus. 1011mb.
 
+Metarea II has ITCZ crossing my course a little above three degrees.
+
 07:30Z 03°36'N 26°48'W Light breeze port quarter. Cumulus with no significant
 build in them. Humid. 1010mb.
 
@@ -101,6 +103,8 @@ flicker. Unnerving.  I was up well past midnight trying to distract myself.
 
 11:20Z 03°24'N 26°50'W Switched the headsail to the yankee. Gentle breeze
 broad to port. 5kts. 1011mb. Got sporty with the drifter. Now feels tame.
+
+Metarea II has ITCZ at 3°N.
 
 13:30Z 03°14'N 26°52'W Wind clocking. Brought it forward toward the beam.
 5kts. Clear to north and east. Scattered cirrus thickening to broken
@@ -154,6 +158,16 @@ Sea glassy. 1010mb.
 09:35Z 02°06'N 27°08'W Sailing hard heeled. Full main, staysail, drifter
 close to port. 6kts 210°T Few cirrus. 1011mb.
 
+10:24Z I want to keep east of Peter and Paul rocks. Hundreds of kilometers east
+if possible. It is not the hazard of the rocks. They are a reference.  All of
+the winds and currents set west. I don't want to get swept up to the north side
+of the bulge of Brasil, nor even close.
+
+On the other hand, a tongue of light air and doldrums licks out from Africa,
+from the Guinea coast. Here at 2°N 27°10'W I'm on the western tip of that
+tongue. So: as close as possible to the tip of the tongue that licks out
+to taste the rocks.
+
 12:02Z 01°55'N 27°16'W Full main, staysail, drifter close to port on gentle
 breeze. 220°T 6kts v. 5.5kts. Scattered cumulus puff balls, no cirrus.
 
@@ -182,6 +196,9 @@ after waking cought with some harmless cumulus. Fell off the wind 5° to 190°T
 08:50Z 00°34'N 27°40'W Raised the yankee and the boat goes a lot better.
 Close to port on gentle breeze. 190°T 5kts.
 
+09:15Z I'm out of the doldrums for sure, in the minutes, less than a degree
+from the equator.
+
 11:20Z 00°23'N 27°43'W Mares tails point solidly to north. Three puffball
 cumulus well astern to the north. Southeast trades set solid on a gentle
 breeze. Metarea V puts the ITCZ line about two degrees north of me at
@@ -207,6 +224,8 @@ You know you are in the doldrums (ITCZ) when you:
 - fly light wind sails expecting gust fronts from cumulonimbus when they
   succeed in building and dissipating as showers. These move west.
 
-The zone can dissipate at one lattitude while forming at another. It doesn't
-have to move like a front.
+The zone can dissipate at one latitude while forming at another. It doesn't
+have to move like a front. I possibly saw it twice, or passed through an
+area where it was dissipating before reaching an area where it was
+establishing itself.
 
