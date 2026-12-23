@@ -23,7 +23,7 @@ It isn't possible to function in a first class way in this world, now, without
 good internet. The celular internet signals available in Mindelo were 3G.
 That is fifteen or twenty year old technology. The wifi internet available
 in a few restaurants and cafe's was slow and intermitently connected.
-Granted, São Vicente is an island. Unlike Uruguay, they have not invested
+Granted, São Vicente is an island. They have not invested
 in internet infrastructure and maintained high speed, high bandwidth
 intercontinental cable connections-- at least not from São Vicente.
 The market is simply too small and thus underserved.
@@ -31,8 +31,8 @@ The market is simply too small and thus underserved.
 Connecting with my Starlink, I found that the Cloudfront service would not
 permit connections.  Many popular web sites use Cloudfront to filter connection
 attempts of programs or bots and malicious actors. These sites were not open
-for use from Cabo Verde. Using a VPN did not help. Starlink still reported my
-location as being from Cabo Verde. The walls and gateways of the internet
+for use from Mindelo. Using a VPN did not help. Starlink still reported my
+location as being from Mindelo. The walls and gateways of the internet
 are profusion. It's getting harder to be allowed through the gateways.
 
 Making purchases using contactless payments was impossible
@@ -51,22 +51,27 @@ currency, cost ten dollars. It was a fixed cost. I could have changed a
 hundred for the same fee. The rate of exchange was not as good as what
 my credit card offered when I could use it. I got about $27 worth of local
 currency for my forty dollars. I don't begrudge them really. I can't imagine
-how they turned those twenty dollar bills into anything useful.
+how difficult it might have been for them to turn those twenty dollar bills
+into anything useful.
 
-Later I took a few small Euro bills and found people in the line to check out
+Later I took a few small Euro bills and found sailors in the line to check out
 of the country who wanted to change the Shields that they were still carrying
 back into Euros.
 
 Everywhere I walked, day or night, there were individual, skeletal, hungry
 looking dark skinned men loitering and watching. Sometimes they would call out
-to try and strike-up a conversation. The conversation always went to offers,
-let me do this or that for you in return for cash. With the slightest
-acknowledgement, they would follow insistently.
+or pursue me to try and strike-up a conversation. The conversation always went
+to offers, let me do this or that for you in return for cash. With the
+slightest acknowledgement, they would follow insistently. I could not offer
+them the decency of a smile nor a friendly nod.
 
-As in most places, the darker the skin the poorer the person. Any of the locals
-I saw in restaurants were very light skinned. The status symbol they frequently
-sported was an Apple watch. Young women with some English and/or French could
-get work waiting tables if they were fortunate.
+As in most places, always with exceptions, the darker the skin the poorer the
+person. Any of the locals I saw in restaurants were very light skinned. The
+status symbol they frequently sported was an Apple watch. Young women with some
+English and/or French could get work waiting tables if they were fortunate.
+Others could work in the Chinese knick-knack stores, where the owners had
+decided it was more cost effective to populate the store with an employee for
+every aisle than to take the slippage they would otherwise suffer.
 
 Although hundreds of sailboats pass through every year during these months,
 the selection and supply in the supermarkets was very limited. It is not a
@@ -92,5 +97,4 @@ and climate change marginalize and starve billions of people. The developed
 world turns its back on them and hides behind walls that exclude them, leaving
 them apart in vast slums and wastelands to perish. It will pay to be on the
 right side of that wall.
-
 
