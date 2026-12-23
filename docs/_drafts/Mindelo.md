@@ -6,95 +6,103 @@ tags:
 excerpt: The vision the place left me with was one of a dystopic world
 ---
 
-I wasn't going to write about Mindelo because I don't have a lot of good
-things to say. I'm afraid I'll sound like an American turning up their nose
-at the less advantaged. Most likely I am. What I want to share is how
-marginalized the place is. It applies in general that, being poor, it is extra
-hard to get a leg up and climb out of poverty.  You are outside of a walled
-city. The guards at the gates turn you away. Doors that open for others do not
-open for you.  Opportunities granted to others are simply not available to you.
-This is true for poor nations as well. It is true for Cabo Verde.
+No iba a escribir sobre Mindelo porque no tengo muchas cosas buenas que decir.
+Me da miedo parecer un estadounidense que mira con desdén a los menos
+favorecidos. Probablemente lo sea. Lo que quiero compartir es lo marginado que
+está este lugar. En general, cuando se es pobre, resulta mucho más difícil dar
+un paso adelante y salir de la pobreza. Estás fuera de una ciudad amurallada.
+Los guardias en las puertas te rechazan. Las puertas que se abren para otros no
+se abren para ti. Las oportunidades que se les otorgan a otros simplemente no
+están disponibles para ti. Esto también es cierto para las naciones pobres. Es
+cierto para Cabo Verde.
 
-Cabo Verde, with it's tourism propaganda and the propaganda around its
-participation in the 2026 World Cup, is doing its best to present a progressive
-and prosperous image to the world. What I saw was poverty.
+Cabo Verde, con su propaganda turística y la propaganda en torno a su
+participación en la Copa Mundial de 2026, está haciendo todo lo posible por
+presentar una imagen progresista y próspera al mundo. Lo que yo vi fue pobreza.
 
-It isn't possible to function in a first class way in this world, now, without
-good internet. The celular internet signals available in Mindelo were 3G.
-That is fifteen or twenty year old technology. The wifi internet available
-in a few restaurants and cafe's was slow and intermitently connected.
-Granted, São Vicente is an island. They have not invested
-in internet infrastructure and maintained high speed, high bandwidth
-intercontinental cable connections-- at least not from São Vicente.
-The market is simply too small and thus underserved.
+Hoy en día, no es posible desenvolverse de manera óptima en este mundo sin un
+buen servicio de Internet. Las señales de Internet celular disponibles en
+Mindelo eran de 3G. Esa es una tecnología de hace quince o veinte años. El
+Internet wifi disponible en algunos restaurantes y cafés era lento y la
+conexión era intermitente. Es cierto que São Vicente es una isla. No han
+invertido en infraestructura de Internet ni han mantenido conexiones por cable
+intercontinentales de alta velocidad y gran ancho de banda —al menos no desde
+São Vicente—. El mercado es simplemente demasiado pequeño y, por lo tanto, está
+desatendido.
 
-Connecting with my Starlink, I found that the Cloudfront service would not
-permit connections.  Many popular web sites use Cloudfront to filter connection
-attempts of programs or bots and malicious actors. These sites were not open
-for use from Mindelo. Using a VPN did not help. Starlink still reported my
-location as being from Mindelo. The walls and gateways of the internet
-are profusion. It's getting harder to be allowed through the gateways.
+Al conectarme con mi Starlink, descubrí que el servicio Cloudfront no permitía
+las conexiones. Muchos sitios web populares usan Cloudfront para filtrar los
+intentos de conexión de programas, bots y actores maliciosos. Estos sitios no
+estaban disponibles para su uso desde Mindelo. Usar una VPN no sirvió de nada.
+Starlink seguía reportando que mi ubicación era desde Mindelo. Las barreras y
+los portadas guardadas a Internet son abundantes. Cada vez es más difícil que
+te dejen pasar por esas puertas de acceso.
 
-Making purchases using contactless payments was impossible
-at most businesses. Only a few businesses in the waterfront area, that served
-tourists from the cruise ships and from the marina were able to do so.
-The ATM machines were the old type that takes the card away while you make
-the transaction. There was no way that I was going to give them my card.
+Realizar compras con pagos sin contacto era imposible en la mayoría de los
+comercios. Solo unos pocos negocios en la zona del malecón, que atendían a
+turistas de los cruceros y del puerto deportivo, podían hacerlo. Los cajeros
+automáticos eran del tipo antiguo que se queda con la tarjeta mientras realizas
+la transacción. De ninguna manera iba a entregarles mi tarjeta.
 
-Instead, I brought some dollars to a branch of the national bank. The guard
-gave you a number and there was no display of the number for the next
-person in line. The guard decided. I waited for the guard to decide that it
-was my turn.
+En su lugar, llevé algunos dólares a una sucursal del banco nacional. El
+guardia te daba un número y no había ningún letrero que indicara el número de
+la siguiente persona en la fila. El guardia decidía. Esperé a que el guardia
+decidiera que era mi turno.
 
-Changing two United States twenty dollar bills into Shields, the local
-currency, cost ten dollars. It was a fixed cost. I could have changed a
-hundred for the same fee. The rate of exchange was not as good as what
-my credit card offered when I could use it. I got about $27 worth of local
-currency for my forty dollars. I don't begrudge them really. I can't imagine
-how difficult it might have been for them to turn those twenty dollar bills
-into anything useful.
+Cambiar dos billetes de veinte dólares de Estados Unidos a escudos, la moneda
+local, costó diez dólares. Era un costo fijo. Podría haber cambiado cien por la
+misma comisión. El tipo de cambio no era tan bueno como el que ofrecía mi
+tarjeta de crédito cuando podía usarla. Obtuve el equivalente a unos 27 dólares
+en moneda local por mis cuarenta dólares. La verdad es que no les guardo
+rencor. No puedo imaginar lo difícil que les debe haber resultado convertir
+esos billetes de veinte dólares en algo útil.
 
-Later I took a few small Euro bills and found sailors in the line to check out
-of the country who wanted to change the Shields that they were still carrying
-back into Euros.
+Más tarde saqué unos cuantos billetes pequeños de euros y encontré a marineros
+en la fila para salir del país. Pide los que querían cambiar los escudos que
+aún llevaban a euros. Les dió un buen cambio.
 
-Everywhere I walked, day or night, there were individual, skeletal, hungry
-looking dark skinned men loitering and watching. Sometimes they would call out
-or pursue me to try and strike-up a conversation. The conversation always went
-to offers, let me do this or that for you in return for cash. With the
-slightest acknowledgement, they would follow insistently. I could not offer
-them the decency of a smile nor a friendly nod.
+Por dondequiera que caminara, de día o de noche, había hombres de piel oscura,
+delgados como esqueletos y de aspecto hambriento, merodeando y observando. A
+veces me llamaban o me seguían para tratar de entablar una conversación. La
+conversación siempre terminaba en ofertas: «Déjame hacer esto o aquello por ti
+a cambio de dinero en efectivo». Ante la más mínima señal de interés, me
+seguían insistentemente. No podía ofrecerles ni la decencia de una sonrisa ni
+un gesto amistoso con la cabeza.
 
-As in most places, always with exceptions, the darker the skin the poorer the
-person. Any of the locals I saw in restaurants were very light skinned. The
-status symbol they frequently sported was an Apple watch. Young women with some
-English and/or French could get work waiting tables if they were fortunate.
-Others could work in the Chinese knick-knack stores, where the owners had
-decided it was more cost effective to populate the store with an employee for
-every aisle than to take the slippage they would otherwise suffer.
+Como en la mayoría de los lugares, siempre con excepciones, cuanto más oscura
+la piel, más pobre la persona. Todos los lugareños que vi en los restaurantes
+tenían la piel muy clara. El símbolo de estatus que solían lucir era un Apple
+Watch. Las mujeres jóvenes que sabían algo de inglés o francés podían conseguir
+trabajo como meseras si tenían suerte. Otras podían trabajar en las tiendas
+chinas de baratijas, donde los dueños habían decidido que era más rentable
+tener un empleado en cada pasillo que asumir las pérdidas que de otra manera
+sufrirían.
 
-Although hundreds of sailboats pass through every year during these months,
-the selection and supply in the supermarkets was very limited. It is not a
-place to provision for a long journey. You could buy fish and some fruits and
-vegetables from people installed on street corners. Red meat was of dubious
-provenance. I was able to buy white rice, flour and tomato paste. Fortunately,
-I was already carrying most of what I need.
+Aunque cada año pasan por aquí cientos de veleros durante estos meses, la
+variedad y el surtido en los supermercados eran muy limitados. No es un lugar
+para abastecerse para un viaje largo. Se podía comprar pescado y algunas frutas
+y verduras a la gente que se instalaba en las esquinas. La carne roja era de
+procedencia dudosa. Pude comprar arroz blanco, harina y pasta de tomate.
+Afortunadamente, ya llevaba conmigo la mayor parte de lo que necesitaba.
 
-Each night, from the anchorage, I could hear some tambors. It was very basic
-and unimaginative compared to what I've heard in the streets of Montevideo.
-Otherwise, on the radio and in the few better restauants there was very
-beautiful live music for a few hours at night. I had a dish called Chasapa that
-is a casuela of beans, potatoes, and meat in a savory sauce that was most
-delicious.  I had a very good pizza. A roasted quarter chicken was a treat.
+Cada noche, desde el fondeadero, podía escuchar algunos tambores. Era algo muy
+básico y poco creativo en comparación con lo que he escuchado en las calles de
+Montevideo. Por lo demás, en la radio y en los pocos restaurantes de mejor
+nivel había música en vivo muy hermosa durante unas horas por la noche. Probé
+un platillo llamado «Cachupa», que es una casuela de frijoles, papas y carne en
+una salsa sabrosa que estaba deliciosa. Comí una pizza muy buena. Un cuarto de
+pollo asado fue todo un lujo.
 
-This was probably the first time in my life that I have visited a place that
-was truly poor. No place I've ever been in my life comes close. It felt
-cruel to walk around the streets near the marina with the other privileged
-white european cruisers in the port. We stood-out badly.
+Probablemente esta fue la primera vez en mi vida que visité un lugar que era
+verdaderamente pobre. Ningún lugar en el que haya estado en mi vida se le
+acerca. Me pareció cruel caminar por las calles cerca del puerto deportivo
+junto con los otros navegantes europeos blancos y privilegiados que estaban en
+el puerto. Destacábamos mucho.
 
-The vision the place left me with was one of a dystopic world in which machines
-and climate change marginalize and starve billions of people. The developed
-world turns its back on them and hides behind walls that exclude them, leaving
-them apart in vast slums and wastelands to perish. It will pay to be on the
-right side of that wall.
+La imagen que me dejó ese lugar fue la de un mundo distópico en el que las
+máquinas y el cambio climático marginan y matan de hambre a miles de millones
+de personas. El mundo desarrollado les da la espalda y se esconde detrás de
+muros que los excluyen, dejándolos aislados en vastos barrios marginales y
+terrenos baldíos para que perezcan. Vale la pena estar del lado correcto de ese
+muro.
 
