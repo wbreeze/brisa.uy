@@ -18,8 +18,9 @@ tradition varies among nations and customs. Generally it is an ego sacrificing
 ritual of surrender to the hands of Neptune or Poseidon— the Roman and Greek
 names for the god who rules the oceans.
 
-I had planned and prepared some makeup and burlesque costume together with this
-rhyme in English for the occasion:
+Being that I had to initiate myself, with no human intermediary between me
+and the god, I had planned and prepared some makeup and burlesque costume
+together with this rhyme in English:
 
 ```
 Hear! I surrender to Neptune's hand
@@ -62,7 +63,7 @@ being caught north of the bulge of Brazil.
 
 When you consult the pilot charts for the middle Atlantic, you see that
 the tradewinds and equatorial current split at the bulge of Brazil, around
-Recife and Natal. If you are too far north, you get set up the north coast.
+Recife and Natal. If you are too far north, you get set toward the north coast.
 Then your option is to visit French Guyana and continue to the Caribbean.
 As a long and chancy alternative, you make the north coast and wait for
 rare winds favorable for short jumps around to Recife.
@@ -70,6 +71,19 @@ rare winds favorable for short jumps around to Recife.
 All of this was quite literally my nightmare the night after passing the
 equator, while being punished or tested by Neptune. I felt truly contrite.
 
-Neptune sets the conditions. All we sailors can do is respond. We must accept
-what comes and do what we can with it. Is that not true for all of life?
+Neptune sets the conditions. All we sailors can do is respond.
+Ocean teaches you. There will be good times and bad times, easy times and
+tough times. Nothing for it but to be in it and respond. Appreciate.
+This is your life.
+
+In the morning while making coffee, the sun came through the galley portal.
+Outside the hatch, a rain shower was wetting the benches in the cockpit.
+I thought, "there's a rainbow in this somewhere."
+
+Sure enough, looking west, a rainbow rose out of the ocean, soared brightly,
+bow to stern in a perfectly circular arc through blue sky and disappeared back
+into the ocean at the other end. It was faintly doubled as well.
+
+To add to the gift, a few white caps decorated the sea surface as a gentle
+breeze came up. Then we were sailing.
 
