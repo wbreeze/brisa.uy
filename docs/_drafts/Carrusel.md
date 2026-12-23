@@ -3,49 +3,55 @@ layout: post
 title: Carrusel
 date: 2026-12-16
 tags: naturaleza astronomía
-excerpt: A look at the points of the axis around which revolve the stars.
+excerpt: Una mirada a los puntos del eje alrededor del cual giran las estrellas
 ---
 
-I set alarms to wake and view Polaris and the Southern Cross, Crux, at the
-same time. Waking and emerging from the cabin to look, Polaris was always dim,
-sometimes obscured low on the horizon behind the stern of the boat. I had to
-look over or around the wind vane to find it.
+Programé alarmas para despertarme y observar la Estrella Polar y la Cruz del
+Sur (Crux) al mismo tiempo. Al despertarme y salir de la cabina para mirar, la
+Estrella Polar siempre se veía tenue; a veces, estaba oculta cerca del
+horizonte, detrás de la popa del barco. Tenía que mirar por encima o alrededor
+de la veleta para encontrarla.
 
-In the northern hemisphere, the altitude of Polaris is equal to the latitude of
-the observer.  Less than ten degrees above the horizon, the extra distance
-through the atmosphere dims celestial objects substantially. Furthermore,
-clouds and haze obsure them.  In short, Polaris does not have to set below the
-horizon, when I cross the equator, for it to lower out of sight.
+En el hemisferio norte, la altitud de la Estrella Polar es igual a la latitud
+del observador. A menos de diez grados sobre el horizonte, la distancia
+adicional a través de la atmósfera atenúa considerablemente los objetos
+celestes. Además, las nubes y la neblina los ocultan. En resumen, no es
+necesario que la Estrella Polar se ponga por debajo del horizonte, cuando cruzo
+el ecuador, para que baje hasta quedar fuera de mi vista.
 
-In the south, first the false cross rose out of the horizon on the port side of
-the bow.  I knew it to be the false cross. It is too big and slightly askew.
-It is an asterism at the stern of Carina formed by Markeb, Aspidiske, Avior and
-Delta Vela. It is on the edge of the milky way, on the side toward Canopus.
+En el sur, primero la falsa cruz se elevó desde el horizonte a babor de la
+proa. Sabía que era la falsa cruz. Es demasiado grande y está ligeramente
+torcida. Se trata de un asterismo en la popa de Carina formado por Markeb,
+Aspidiske, Avior y Delta Vela. Se encuentra en el borde de la Vía Láctea, en el
+lado hacia Canopus.
 
-At my current position and this time of year, Acrux— the innermost and
-brightest of the stars that form Crux —does not rise until three in the
-morning. Two hours later it is more than ten degrees above the horizon. It is
-bright. It ought to be visible fairly low to the horizon.  A little after five
-in the morning Crux was behind cloud, not yet high enough to see. I gave up.
+En mi posición actual y en esta época del año, Acrux —la más interna y
+brillante de las estrellas que forman Crux— no sale hasta las tres de la
+mañana. Dos horas más tarde se encuentra a más de diez grados sobre el
+horizonte. Es brillante. Debería ser visible bastante cerca del horizonte. Poco
+después de las cinco de la mañana, Crux estaba oculta tras las nubes, aún no lo
+suficientemente alta como para verla. Me di por vencido.
 
-By some miracle I woke up a little after six. It was still dark enough to
-see all of the stars although there was a faint glow of dawn on the eastern
-horizon. At 6:15 UTC there it was— Crux in all of its glory, pointing straight
-toward the south pole. Bright Acrux and Bcrux shone like diamonds nestled deep
-in the milky, light cloud of stars.
+Por algún milagro, me desperté poco después de las seis. Todavía estaba lo
+suficientemente oscuro como para ver todas las estrellas, aunque había un tenue
+resplandor del amanecer en el horizonte oriental. A las 6:15 UTC ahí estaba:
+Crux en todo su esplendor, apuntando directamente hacia el Polo Sur. Las
+brillantes Acrux y Bcrux resplandecían como diamantes enclavados en lo profundo
+de la nube lechosa y luminosa de estrellas.
 
-Standing naked on the bench in the cockpit, holding fast to the boom cradle, I
-looked aft. The end of the big dipper hanging upside-down pointed the way.
-There, low above the horizon, peeking at me dimly through the atmosphere,
-the point that barely moves, the pivot of the northern sky, Polaris.
+De pie, sin ropa, en el banco de la cabina, agarrándome con fuerza al soporte
+de la botavara, miré hacia popa. El extremo de la Osa Mayor, colgado boca
+abajo, señalaba el camino. Ahí, cerca del horizonte, asomándose débilmente a
+través de la atmósfera, el punto que apenas se mueve, el eje del cielo del
+norte: la Estrella Polar.
 
-Directly above me was Regulus shining brightly in Leo.  More likely I was
-looking at Jupiter, brighter, right next to Regulus.  Mars was also in Leo.
-Orion, my current, all night companion was setting down low in the west.  Venus
-shown brightly above the sky glow of the eastern horizon.
+Justo encima de mí brillaba intensamente Regulus en Leo. Lo más probable es que
+estuviera viendo a Júpiter, más brillante, justo al lado de Regulus. Marte
+también estaba en Leo. Orión, mi compañero de toda la noche, se ponía bajo en
+el oeste. Venus brillaba intensamente por encima del resplandor del horizonte
+oriental.
 
-I had succeeded in reproducing an image from Eduardo Rejduch' book that had
-burned its way into my memory. I have connected the pole star of the north
-with the Southern Cross, that points to the pole of the south.
-My position: 07°11.9'N 26°26.7'W.
+Había logrado reproducir una imagen del libro de Eduardo Rejduch que se había
+grabado a fuego en mi memoria. He conectado la Estrella Polar del norte con la
+Cruz del Sur, que apunta hacia el polo sur. Mi posición: 07°11.9’N 26°26.7’O.
 
