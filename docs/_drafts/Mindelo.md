@@ -2,8 +2,8 @@
 layout: post
 title: Mindelo
 date: 2026-12-14
-tags:
-excerpt: The vision the place left me with was one of a dystopic world
+tags: lugares cabo_verde
+excerpt: La imagen que me dejó ese lugar fue la de un mundo distópico
 ---
 
 No iba a escribir sobre Mindelo porque no tengo muchas cosas buenas que decir.
@@ -15,6 +15,10 @@ Los guardias en las puertas te rechazan. Las puertas que se abren para otros no
 se abren para ti. Las oportunidades que se les otorgan a otros simplemente no
 están disponibles para ti. Esto también es cierto para las naciones pobres. Es
 cierto para Cabo Verde.
+
+![Transbordadores en Porto Grande, Mindelo](
+  {{ 'assets/images/2026/12Mindelo/DCL_6488.JPG' | relative_url }}
+)
 
 Cabo Verde, con su propaganda turística y la propaganda en torno a su
 participación en la Copa Mundial de 2026, está haciendo todo lo posible por
@@ -38,6 +42,10 @@ Starlink seguía reportando que mi ubicación era desde Mindelo. Las barreras y
 los portadas guardadas a Internet son abundantes. Cada vez es más difícil que
 te dejen pasar por esas puertas de acceso.
 
+![Mindelo](
+  {{ 'assets/images/2026/12Mindelo/DCL_6493.JPG' | relative_url }}
+)
+
 Realizar compras con pagos sin contacto era imposible en la mayoría de los
 comercios. Solo unos pocos negocios en la zona del malecón, que atendían a
 turistas de los cruceros y del puerto deportivo, podían hacerlo. Los cajeros
@@ -51,11 +59,15 @@ decidiera que era mi turno.
 
 Cambiar dos billetes de veinte dólares de Estados Unidos a escudos, la moneda
 local, costó diez dólares. Era un costo fijo. Podría haber cambiado cien por la
-misma comisión. El tipo de cambio no era tan bueno como el que ofrecía mi
+misma comisión. El monte de cambio no era tan bueno como el que ofrecía mi
 tarjeta de crédito cuando podía usarla. Obtuve el equivalente a unos 27 dólares
 en moneda local por mis cuarenta dólares. La verdad es que no les guardo
 rencor. No puedo imaginar lo difícil que les debe haber resultado convertir
 esos billetes de veinte dólares en algo útil.
+
+![Mercado en Mindelo](
+  {{ 'assets/images/2026/12Mindelo/IMG_2434.jpeg' | relative_url }}
+)
 
 Más tarde saqué unos cuantos billetes pequeños de euros y encontré a marineros
 en la fila para salir del país. Pide los que querían cambiar los escudos que
@@ -78,6 +90,10 @@ chinas de baratijas, donde los dueños habían decidido que era más rentable
 tener un empleado en cada pasillo que asumir las pérdidas que de otra manera
 sufrirían.
 
+![Puerto Deportivo de Mindelo](
+  {{ 'assets/images/2026/12Mindelo/DCL_6489.JPG' | relative_url }}
+)
+
 Aunque cada año pasan por aquí cientos de veleros durante estos meses, la
 variedad y el surtido en los supermercados eran muy limitados. No es un lugar
 para abastecerse para un viaje largo. Se podía comprar pescado y algunas frutas
@@ -92,6 +108,10 @@ nivel había música en vivo muy hermosa durante unas horas por la noche. Probé
 un platillo llamado «Cachupa», que es una casuela de frijoles, papas y carne en
 una salsa sabrosa que estaba deliciosa. Comí una pizza muy buena. Un cuarto de
 pollo asado fue todo un lujo.
+
+![Mercado en Mindelo](
+  {{ 'assets/images/2026/12Mindelo/IMG_2435Crop.jpeg' | relative_url }}
+)
 
 Probablemente esta fue la primera vez en mi vida que visité un lugar que era
 verdaderamente pobre. Ningún lugar en el que haya estado en mi vida se le
