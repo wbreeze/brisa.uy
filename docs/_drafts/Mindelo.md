@@ -2,7 +2,7 @@
 layout: post
 title: Mindelo
 date: 2026-12-14
-tags: lugares cabo_verde
+tags: lugares cabo_verde economía
 excerpt: La imagen que me dejó ese lugar fue la de un mundo distópico
 ---
 
@@ -30,12 +30,12 @@ Mindelo eran de 3G. Esa es una tecnología de hace quince o veinte años. El
 Internet wifi disponible en algunos restaurantes y cafés era lento y la
 conexión era intermitente. Es cierto que São Vicente es una isla. No han
 invertido en infraestructura de Internet ni han mantenido conexiones por cable
-intercontinentales de alta velocidad y gran ancho de banda —al menos no desde
-São Vicente—. El mercado es simplemente demasiado pequeño y, por lo tanto, está
+intercontinentales de alta velocidad y gran ancho de banda— al menos no desde
+São Vicente. El mercado es simplemente demasiado pequeño y, por lo tanto, está
 desatendido.
 
-Al conectarme con mi Starlink, descubrí que el servicio Cloudfront no permitía
-las conexiones. Muchos sitios web populares usan Cloudfront para filtrar los
+Al conectarme con mi Starlink, descubrí que el servicio Cloudflare no permitía
+las conexiones. Muchos sitios web populares usan Cloudflare para filtrar los
 intentos de conexión de programas, bots y actores maliciosos. Estos sitios no
 estaban disponibles para su uso desde Mindelo. Usar una VPN no sirvió de nada.
 Starlink seguía reportando que mi ubicación era desde Mindelo. Las barreras y
@@ -123,6 +123,6 @@ La imagen que me dejó ese lugar fue la de un mundo distópico en el que las
 máquinas y el cambio climático marginan y matan de hambre a miles de millones
 de personas. El mundo desarrollado les da la espalda y se esconde detrás de
 muros que los excluyen, dejándolos aislados en vastos barrios marginales y
-terrenos baldíos para que perezcan. Vale la pena estar del lado correcto de ese
-muro.
+terrenos baldíos para que perezcan. Saldra imperativo estar del lado próspero
+de ese muro.
 
