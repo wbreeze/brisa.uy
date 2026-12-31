@@ -3,196 +3,204 @@ layout: post
 title: Bahía São Pedro
 date: 2026-12-27
 tags: cabo_verde sociedád
-excerpt: Camping on the outskirts of a village.
+excerpt: Estaba acampado en su patio delantero.
 ---
 
-I left Mindelo, Porto Grande and sailed on a reach out of the bay, into the
-channel where the wind was fresh. I put the wind on one quarter, to starboard.
-Later I jibed to put the wind on the port quarter. Together with fresh wind was
-a knot or two of current out in the channel between the two islands.  The waves
-were not too big.
+Salí de Mindelo, Porto Grande, y navegué en un alcance hacia afuera de la
+bahía, entrando al canal donde el viento soplaba fuerte. Puse el viento en un
+cuarto, a estribor. Más tarde hice una trasluchada para poner el viento en el
+cuarto de babor. Junto con el viento fuerte, había una corriente de uno o dos
+nudos en el canal entre las dos islas. Las olas no eran muy grandes.
 
-Pretty soon, I made Ponta do Lombo Vermelho.  Passing this point I was
-sheltered from the wind and current.  Things settled down. The sea smoothed
-out. The wind clocked to my bow.
+Al poco tiempo, llegué a Ponta do Lombo Vermelho. Al pasar este punto, quedé
+protegido del viento y la corriente. Las cosas se calmaron. El mar se suavizó.
+El viento giró hacia mi proa.
 
-While putting the sails away and switching to the motor, to port was Bahía da
-Riberna surrounded by a horseshoe of cliffs.  Deep inside was perfectly calm
-and flat water.  There were fish nursuries set-up, and a dock.  There were
-currents and eddies of wind moving across the mouth of the bay, including a
-patch with riffling of water as with rapids in a river. I remained clear.
+Mientras guardaba las velas y cambiaba al motor, a babor se encontraba la Bahía
+da Riberna, rodeada por un arco de acantilados. En lo más profundo, el agua
+estaba perfectamente tranquila y lisa. Había criaderos de peces instalados y un
+muelle. Había corrientes y remolinos de viento que atravesaban la desembocadura
+de la bahía, incluyendo una zona con remolino de agua como los rápidos de un
+río. Me mantuve alejado.
 
-While rounding Ponta Machado the wind came-up again on the bow.
-There, perched on a rock outcropping from the cliffs, a lighthouse with a path
-leading to it along the side of the cliff, from the beach of São Pedro.  People
-call it a church.  If you look closely at it, it is a lighthouse that was built
-on the plan of a church.  If you think about it, the plan of a church works for
-a lighthouse.   You turn the steeple into the light. You turn the church
-building into the house.  What do people do? They call it a church.
+Al rodear Ponta Machado, el viento volvió a soplar de proa. Allí, encaramado en
+un afloramiento rocoso de los acantilados, había un faro al que conducía un
+sendero a lo largo del acantilado, desde la playa de São Pedro. La gente lo
+llama iglesia. Si lo miras de cerca, es un faro que se construyó siguiendo el
+plano de una iglesia. Si lo piensas bien, el plano de una iglesia funciona para
+un faro. Conviertes el campanario en la luz. Conviertes el edificio de la
+iglesia en la casa. ¿Qué hace la gente? Lo llaman iglesia.
 
 ## Bahía de São Pedro
 
-Making Bahía de São Pedro the wind was fresh again forward of the beam.
-It's possible, even suggested to anchor there on the west end of the beach.
-That location is exposed to all of the wind that flows down this valley
-aligned perfectly with the prevailing wind.  The slope of the ground there
-is also quite steep.
+Al llegar a la Bahía de São Pedro, el viento volvió a soplar fresco por delante
+de la amura. Es posible, e incluso recomendable, fondear allí, en el extremo
+oeste de la playa. Ese lugar está expuesto a todo el viento que baja por este
+valle, alineado perfectamente con el viento predominante. La pendiente del
+terreno allí también es bastante pronunciada.
 
-Across the bay, to the east end, is an area somewhat sheltered by a
-rise in the land, with a village on the beginning of the rise, overlooking
-the bay. I could see two other sailboats anchored there on either side of a
-mooring field of fishing boats below the town.
+Al otro lado de la bahía, en el extremo este, hay una zona algo protegida por
+una elevación del terreno, con un pueblo al pie de la colina, con vista a la
+bahía. Pude ver otros dos veleros anclados allí, a ambos lados de un campo de
+amarres de barcos de pesca debajo del pueblo.
 
-Although there was fresh wind, I had already doused sail and gone to motor.
-It is only a mile to cross the bay and the sea was only rippled due to
-the shelter of the land to windward.
+Aunque había viento fuerte, ya había arriado las velas y navegaba a motor. Solo
+hay una milla para cruzar la bahía y el mar apenas tenía ondulaciones debido al
+resguardo que ofrece la tierra a barlovento.
 
-### Airport
+## Aeropuerto
 
-They put an airport in this valley. The approach end of the runway is
-just past the beach. The airport will almost always
-have wind going straight down this runway. I think they will only ever
-use this one runway, almost never the runway in the opposite direction.
-With the twenty knot wind, there is an advantage of twenty knots of airspeed
-before even starting the takeoff
-roll.  It is the same with landing. Whe wind takes twenty knots away from the
-ground speed when touching the pavement.
+Construyeron un aeropuerto en este valle. El extremo de aproximación de la
+pista está justo más allá de la playa. En el aeropuerto casi siempre soplará el
+viento directamente a lo largo de esta pista. Creo que solo utilizarán esta
+pista, casi nunca la que está en la dirección opuesta. Con un viento de veinte
+nudos, se cuenta con una ventaja de veinte nudos de velocidad aerodinámica
+incluso antes de comenzar el recorrido de despegue. Lo mismo ocurre con el
+aterrizaje. El viento resta veinte nudos a la velocidad respecto al suelo al
+tocar la pista.
 
-With wind always blowing straight down the valley, straight down the
-runway, it is a well situated airport. The jets came in low over the bay, over
-the beach. I watched one jet take off.  It blew sand and dust
-out of its jet stream into the wind and down over the beach.
+Con el viento soplando siempre directamente por el valle, directamente por la
+pista, es un aeropuerto bien ubicado. Los aviones a reacción llegaban volando
+bajo sobre la bahía, sobre la playa. Observé el despegue de uno de ellos. Su
+estela de gas expulsaba arena y polvo al viento y hacia abajo, sobre la
+playa.
 
-### Anchorage
+## Fondeadero
 
-The rock cliffs over the town did give some shelter from the wind.
-When I anchored, the anchor dragged and then caught suddenly.
-I knew, I just knew, by the way it caught, that it had
-hooked a rock. All I could imagine was that it was hooked on the rock in a
-way that I wouldn't be able to pull it up.  It was the end of an exciting sail.
-The anchor was holding against the fresh wind and with plenty of scope.
+Los acantilados rocosos que rodeaban el pueblo ofrecían algo de protección
+contra el viento. Cuando eché el ancla, esta se deslizó y luego se enganchó de
+repente. Supe, simplemente supe, por la forma en que se enganchó, que se había
+enredado en una roca. Lo único que podía imaginar era que se había enganchado
+en la roca de tal manera que no podría sacarla.  Era el final de una
+emocionante travesía. El ancla se mantenía firme contra el viento fresco y con
+bastante cabo suelto.
 
-I went to work on the snubber that had detached from the stem of the boat
-during the sail. The shackle pin had worked its way loose and gone to the
-bottom of the sea. Perhaps there is some fault in my way of safety wiring
-these. I have a few shackles without pins.
+Me puse a trabajar en el amortiguador que se había desprendido de la proa del
+barco durante la travesía. El pasador del grillete se había aflojado y se había
+hundido en el fondo del mar. Quizás haya algún error en mi forma de asegurar
+estos con alambre de seguridad. Tengo algunos grilletes sin pasadores.
 
-First I swam to it. It was evident, however, that I needed to use wrenches. I
-inflated the dinghy and finished the repair before dark.
+Primero nadé hasta él. Sin embargo, era evidente que necesitaba usar llaves.
+Inflé el bote y terminé la reparación antes de que oscureciera.
 
-## Anchor rescue
+## Rescate del ancla
 
-The next day, I decided to swim on the anchor. There it was,
-wedged underneath a rock ledge. After all of these years of anchoring,
-there is always a first time. The details are a long story. After several swims,
-experimenting with moving the boat, making mistakes, more swims, diving twice,
-ten meters to the bottom (That is deeper than ever in my life I have dived. The
-pressure on my ears was painful in spite of efforts to equalize.) and pulling
-the anchor out from under the rock ledge with very little effort, I had the
-anchor clear and had moved to the less rocky, more sandy area near the moored
-fishing boats.
+Al día siguiente, decidí nadar hasta el ancla. Ahí estaba, atascada debajo de
+una cornisa rocosa. Después de todos estos años de fondear, siempre hay una
+primera vez. Los detalles son una larga historia. Después de nadar varias
+veces, intentar mover el barco, cometer errores, nadar más, bucear dos veces
+hasta el fondo a diez metros de profundidad (esa es la mayor profundidad a la
+que he buceado en mi vida; la presión en mis oídos era dolorosa a pesar de mis
+esfuerzos por igualar la presión) y sacar el ancla de debajo de la cornisa
+rocosa con muy poco esfuerzo, logré liberar el ancla y me trasladé a una zona
+menos rocosa y más arenosa, cerca de los barcos de pesca amarrados.
 
-The anchor rescue took half a day— swimming, getting cold, chilled, even while
-wearing a neoprene, taking breaks in the sun, drying out, warming up,
-having tea.
+El rescate del ancla me llevó medio día: nadar, sentir frío, helarme, incluso
+con el traje de neopreno puesto, tomar descansos al sol, secarme, entrar en
+calor y tomar té.
 
-The next day was the day I had intended to leave. I woke up with a sore
-throat and bad headache. I'd given myself some kind of a cold with my unusual
-aquatic activity.  I slept most of the day, trying to recover.
+Al día siguiente era el día en que tenía previsto partir. Me desperté con dolor
+de garganta y un fuerte dolor de cabeza. Me había resfriado de alguna manera
+por mi inusual actividad acuática. Dormí casi todo el día, tratando de
+recuperarme.
 
-## Industry
+## Industria
 
-The people of the village that overlooked the bay had developed their own
-industries independent of bosses and businesses, corporations and governments.
-The morning I was sick they came out before sunrise,  with just the barest of
-light, at first light. They were out getting their fishing boats ond going to
-work.
+La gente del pueblo que daba a la bahía había desarrollado sus propias
+industrias, independientes de jefes y empresas, corporaciones y gobiernos. La
+mañana en que me sentí mal, salieron antes del amanecer, apenas con la luz más
+tenue, al amanecer. Estaban sacando sus barcos de pesca y yendo a trabajar.
 
-Soon after, women gathered on shore. They started breaking shells, or
-something— tap, tap, tap, tap, tapping all together working to break-up
-something. I couldn't tell exactly what they were doing. I didn't try to
-examine them with binoculars or anything like that.
+Poco después, las mujeres se reunieron en la orilla. Comenzaron a romper
+conchas, o algo así —tap, tap, tap, tap—, golpeando todas juntas para romper
+algo. No pude distinguir exactamente qué estaban haciendo. No intenté
+observarlas con binoculares ni nada por el estilo.
 
-### Chancy boat
+### Un bote arriesgado
 
-A group of men came out to one special boat, about the same size as the
-fishing boats, yet more elaborate, with an inboard motor, a cabin built onto
-it and a conning tower mid-way toward the bow, where someone could get a good
-view of the water.
+Un grupo de hombres se dirigió a un bote especial, más o menos del mismo tamaño
+que los botes de pesca, pero más elaborado, con un motor interno, una cabina
+incorporada y una torre de mando a mitad de camino hacia la proa, desde donde
+se podía tener una buena vista del agua.
 
-The boat was very bow heavy.  The bow was down into the water much further than
-the stern.  It looked overloaded to begin with. The whole boat was sitting low
-in the water. I thought, what have they done to this boat?
+El bote tenía mucha carga en la proa. La proa se hundía en el agua mucho más
+que la popa. Para empezar, parecía sobrecargada. Toda la embarcación se
+encontraba muy hundida en el agua. Pensé: «¿Qué le han hecho a esta
+embarcación?»
 
-The boat didn't look especially seaworthy. Eight young, thin, wiry and strong
-looking men crowded onto it.  They loaded something onto it out of the fishing
-boat. They took the boat near shore and continued more activity there, loading
-more things.  I was keeping an eye on them because the boat looked unstable.  I
-feared for their lives, these eight men that piled onto it, one of them up on
-the tower, doing I don't know what.  I prayed that they were not going to take
-the boat out to sea.  It looked top heavy, too. It looked like a one meter wave
-could topple it and that it might not right itself.
+La embarcación no parecía especialmente apta para navegar. Ocho hombres
+jóvenes, delgados, fibrosos y de aspecto fuerte se apiñaron en ella. Cargaron
+algo en ella desde el barco pesquero. Llevaron la embarcación cerca de la
+orilla y continuaron con más actividades allí, cargando más cosas.
 
-They went off along the beach, along the shore and around the point to the bay
-with the fish nursuries, all of the time hugging the flat water along the
-shoreline. I still would have been very worried about them, except that there
-was an empty fishing boat following them.
+Estaba vigilándolos porque la embarcación se veía inestable. Temía por sus
+vidas, las de esos ocho hombres que se amontonaron en ella, uno de ellos arriba
+en la torre, haciendo no sé qué. Recé para que no se fueran con la embarcación
+mar adentro. También se veía muy inestable en la parte superior. Parecía que
+una ola de un metro podría volcarla y que tal vez no se enderezara por sí sola.
 
-Later in the afternoon, they were back.  I was on the foredeck repairing the
-dinghy before putting it away.  One of them called out to me, "Uruguay!" They
-recognize the flag.  Their national fútbol team  was in the same group as
-Uruguay in the 2026 World cup.  They defeated Uruguay and advanced, effectively
-eliminating Uruguay.
+Se alejaron por la playa, bordeando la costa y rodeando el cabo hacia la bahía
+donde están los criaderos de peces, manteniéndose todo el tiempo cerca de las
+aguas tranquilas junto a la orilla. Aún así habría estado muy preocupado por
+ellos, de no ser porque había un barco de pesca vacío siguiéndolos.
 
-They ferried back and forth a bit with the fishing boats, to
-where they had moored the chancy boat. Eventually they left it, called it
-quits for the day.
+Más tarde, por la tarde, regresaron. Yo estaba en la cubierta de proa reparando
+el bote antes de guardarlo. Uno de ellos me gritó: «¡Uruguay!». Reconocen la
+bandera. Su selección nacional de fútbol estaba en el mismo grupo que Uruguay
+en el Mundial de 2026. Derrotaron a Uruguay y avanzaron, eliminando de hecho a
+Uruguay.
 
-### Swim with the turtles
+Hicieron un par de viajes de ida y vuelta con los barcos de pesca, hasta donde
+habían amarrado el barco precario. Al final lo dejaron ahí y dieron por
+terminado el día.
 
-The next day, I felt better— better enough, anyway.
-I was ready to leave. I started preparing to go.
+### Nadar con las tortugas
 
-Some town locals had started a
-business bringing people off of the beach, out in the fishing boats, to swim
-with green turtles. They had established a green turtle habitat.
-They fed the turtles so that they could carry the tourists out to where they
-had attracted them.  The operators took a mooring while waiting for their
-charges to swim.  Multiple boats would come out and moor in a chain, one to the
-next.  Someone on shore would whistle when it was time to return for a new
-batch of swimmers.
+Al día siguiente, me sentía mejor —lo suficientemente mejor, al menos—. Estaba
+listo para irme. Comencé a prepararme para partir.
 
-The tourists dove off of the boats to swim and snorkle with the green turtles.
-The boat operators hung ladders over the sides to help the people get on and
-off the boats.
+Algunos lugareños del pueblo habían puesto en marcha un negocio que llevaba a
+la gente desde la playa, en los barcos de pesca, a nadar con tortugas verdes.
+Habían establecido un hábitat para las tortugas verdes. Alimentaban a las
+tortugas para que pudieran llevar a los turistas hasta donde las habían
+atraído. Los operadores amarraban mientras esperaban a que sus clientes
+nadaran. Varias embarcaciones salían y se amarraban en cadena, una tras otra.
+Alguien en la orilla silbaba cuando era hora de regresar por un nuevo grupo de
+nadadores.
 
-## Making penance
+Los turistas se zambullían desde las embarcaciones para nadar y hacer esnórquel
+con las tortugas verdes. Los operadores de las embarcaciones colgaban escaleras
+por los costados para ayudar a la gente a subir y bajar de las embarcaciones.
 
-With all of this observing that I was doing, I was olso being observed.
+## Hacer una ofrenda
 
-On the morning I was leaving, one of the turtle swim operators came out and
-circled me, then went back. Later, as I was on deck preparing, they came and
-called to me. Circling me again, the man at the tiller told me about how he had
-worked on charter boats, how he liked my boat, and where could he get a boat
-like this?  How much would one cost?  Well, I said, follow me. You can buy this
-one when I'm done with it.
+Mientras observaba todo esto, yo también estaba siendo observado.
 
-It was clear that the longer I stayed, the more imperative it was going to be
-that I interact with the locals. They grew bolder with time.  I was camped in
-their front yard.  I would have to entertain them or contribute in some way. It
-was clear that the interest was mercenary, not strictly neighborly and
-friendly.  They would be looking to gain from me somehow. They are a community
-doing everything they can to make a living.
+La mañana en que me iba, uno de los operadores de nado con tortugas se acercó y
+dio una vuelta a mi alrededor, luego regresó. Más tarde, mientras estaba en la
+cubierta preparándome, se acercaron y me llamaron. Dando otra vuelta a mi
+alrededor, el hombre al timón me contó cómo había trabajado en lanchas de
+alquiler, que le gustaba mi lancha y me preguntó dónde podría conseguir una
+como esa. «¿Cuánto costaría una?»  «Bueno», les dije, «síganme». «Pueden
+comprarse este cuando ya no lo necesite».
 
-I'm reminded of stories about the Pacific Islands, where it was customary to
-bring an offering to the chief of the village, onshore where you were anchored,
-to ask permission to stay. You could bring a fish. The people in this village
-had plenty of fish. It would have been something else.
+Estaba claro que, cuanto más tiempo me quedara, más imperativo sería que
+interactuara con los lugareños. Se volvían más atrevidos con el tiempo. Estaba
+acampado en su patio delantero. Tendría que entretenerlos o contribuir de
+alguna manera. Estaba claro que el interés era mercenario, no estrictamente de
+buena vecindad y amistad. Buscarían sacarme provecho de alguna manera. Son una
+comunidad que hace todo lo posible por ganarse la vida.
 
-As I sailed away to begin forty days far from shore, sailing the north Atlantic
-ocean to the equator to the south atlantic ocean, I felt I was getting myself
-clear of danger and into safety. The ocean is not desperate. It does not envy
-nor covet nor make schemes. The ocean has no fear nor desire. The ocean
-is patient and impartial. The ocean has been around long before we showed-up on
-the scene. It will be around long after we're gone.
+Me vienen a la mente historias sobre las islas del Pacífico, donde era
+costumbre llevar una ofrenda al jefe del pueblo, en la costa donde se estaba
+fondeado, para pedir permiso para quedarse. Se podía llevar un pescado. La gente
+de este pueblo tenía pescado de sobra. Habría sido algo diferente.
+
+Mientras me alejaba navegando para comenzar cuarenta días lejos de la costa,
+surcando el océano Atlántico Norte hasta el ecuador y luego hacia el océano
+Atlántico Sur, sentí que me estaba alejando del peligro y entrando en zona
+segura. El océano no está desesperado. No envidia, ni codicia, ni trama planes.
+El océano no tiene miedo ni deseos. El océano es paciente e imparcial. El
+océano ya existía mucho antes de que apareciéramos en escena. Seguirá
+existiendo mucho después de que nos hayamos ido.
 
