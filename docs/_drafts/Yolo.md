@@ -6,81 +6,87 @@ tags: comunidád_náutica
 excerpt: Navegante en solitario
 ---
 
-Another solo sailor found me when I posted on the "No Foreign Lands" (NFL) app
-for other boats headed to Brasil. Mattias caught up with me in Mindelo. He was
-an instant hit with me when, after being turned down by the Marina for a shower
-at any price, he allowed me to use some of his watermaker water to wash my hair
-in his cockpit.
+Otro navegante solitario me encontró cuando publiqué un mensaje en la app «No
+Foreign Lands» (NFL) buscando otros barcos que se dirigieran a Brasil. Mattias
+se puso a mi altura en Mindelo. Me cayó muy bien de inmediato cuando, después
+de que en el puerto deportivo le negaran una ducha a cualquier precio, me dejó
+usar un poco de agua de su desalinizadora para lavarme el cabello en su cabina.
 
-Mattias started in Sweden, the island of Gotland. He sailed the summer
-in the British Isles, then to Porto Santo and Madeira, finally down to Tenerife,
-where he first got in touch with me. His boat is a Swedish built Allegro 33, as
-tiny as mine and with very little freeboard. It rides low in the water. He has
-arranged a Raspberry Pi computer to network all of his instruments with their
-differing network protocols into one unified data stream for his chart plotter.
-His lithium batteries and ample solar panels allow him run Starlink, a
-watermaker and a small, efficient refrigerator unit.
+Mattias partió de Suecia, de la isla de Gotland. Navegó durante el verano por
+las Islas Británicas, luego se dirigió a Porto Santo y Madeira, y finalmente
+bajó hasta Tenerife, donde se puso en contacto conmigo por primera vez. Su
+barco es un Allegro 33 de fabricación sueca, tan pequeño como el mío y con muy
+poco francobordo. Navega muy cerca de la superficie del agua. Ha instalado una
+computadora Raspberry Pi para conectar en red todos sus instrumentos, con sus
+diferentes protocolos de red, en un solo flujo de datos unificado para su
+plotter. Sus baterías de litio y sus amplios paneles solares le permiten operar
+Starlink, un desalinizador y un refrigerador pequeño y eficiente.
 
-On his way from Tenerife to Mindelo he sailed for days making pace with a
-square rigged, steel, three masted schooner used as a teaching vessel— the
-Alexander von Humboldt. He'd chatted up a mate on the radio and received an
-invitation to visit. I invited myself to go with him.
+En su travesía de Tenerife a Mindelo, navegó durante días a la par de una
+goleta de acero de tres mástiles con aparejo cuadrado que se utiliza como barco
+escuela: el Alexander von Humboldt. Había charlado con un tripulante por radio
+y recibió una invitación para visitarlo. Me ofrecí a ir con él.
 
-A guard stopped us at the gate of the port. We weren't on the ship's visitor
-list. Mattias talked the guard into calling the manager, who went and found the
-captain. The captain came and found us. Pretty soon we're running after the
-long-legged young German on our way to meet the mate who invited Mattias to
-visit.
+Un guardia nos detuvo en la entrada del puerto. No figurábamos en la lista de
+visitantes del barco. Mattias convenció al guardia para que llamara al gerente,
+quien fue a buscar al capitán. El capitán llegó y nos encontró. Al poco tiempo,
+ya estábamos corriendo tras un joven alemán de piernas largas para encontrarnos
+con el segundo oficial que había invitado a Mattias a visitar el barco.
 
-The mate is a welshman named Marcus. He's on off-duty time. We interrupted
-a meal. In spite of that, he is genial, very friendly. Mattias points-out
-his boat in the anchorage. We get introduced around some of the other crew.
+El segundo oficial es un galés llamado Marcus. Está en su tiempo libre.
+Interrumpimos su comida. A pesar de eso, se muestra afable y muy amigable.
+Mattias le señala su barco en el fondeadero. Nos presentan a algunos de los
+demás tripulantes.
 
-Marcus incorporates us into his off-duty routine while giving us a tour.
-We pass through the ready room where crew don deck boots, foul weather gear and
-harnesses before going out on deck. Descending below deck, he brings us to the
-mess.  There are very young adults or adolescents everywhere— the student
-"crew." They do take an active part in running the ship.
+Marcus nos integra en su rutina de tiempo libre mientras nos da un recorrido.
+Pasamos por la sala de preparación, donde la tripulación se pone botas de
+cubierta, ropa impermeable y arneses antes de salir a cubierta. Al bajar bajo
+cubierta, nos lleva al comedor. Hay adultos muy jóvenes o adolescentes por
+todas partes: la “tripulación” estudiantil. Participan activamente en el manejo
+del barco.
 
-Marcus leaves us to look at the galley while he goes to get another sandwich.
-Everything is industrial sized— a giant grill, two big air fryers. All of it
-is heavily built and firmly attached to the floor. There is plenty of space
-to move around. There is apparently not much need to have handholds everywhere.
+Marcus nos deja echando un vistazo a la cocina mientras va a buscar otro
+sándwich. Todo es de tamaño industrial: una parrilla gigante, dos freidoras de
+aire grandes. Todo está construido de manera robusta y firmemente fijado al
+piso. Hay mucho espacio para moverse. Al parecer, no hay mucha necesidad de
+tener asideros por todas partes.
 
-Next on our tour is a common room, a kind of living room or lounge where
-anyone can congregate. All around are nautical items— model ships, whale bones,
-instruments, pictures in frames. I'm thinking that this ship is very stable
-when it is underway. If this were Brisa, everything would be clattering to
-the floor.
+La siguiente parada de nuestro recorrido es una sala común, una especie de sala
+de estar o salón donde cualquiera puede reunirse. A nuestro alrededor hay
+objetos náuticos: maquetas de barcos, huesos de ballena, instrumentos, fotos
+enmarcadas. Pienso que este barco debe de ser muy estable cuando navega. Si
+esto fuera el Brisa, todo estaría cayéndose al piso.
 
-Marcus would like a smoke. He takes us to the after-deck where we are joined
-by another smoker. This is the one place on the ship, Marcus explains, where
-smoking is permitted. We look at the giant windlasses and braided mooring
-lines four centimeters in diameter.
+A Marcus le gustaría fumar. Nos lleva a la cubierta de popa, donde se nos une
+otro fumador. Este es el único lugar del barco, explica Marcus, donde se
+permite fumar. Observamos los gigantescos molinetes y las amarras trenzadas de
+cuatro centímetros de diámetro.
 
-The bridge is all high technology. There are flat screens everywhere, narry
-one dial and few switches. They have a navtex station for satellite weather.
-He says they have an industrial service from Windy as their primary source
-for weather. Naturally, they have satellite internet.
+El puente de mando es pura alta tecnología. Hay pantallas planas por todas
+partes, casi ningún dial y pocos interruptores. Cuentan con una estación Navtex
+para recibir información meteorológica por satélite. Dice que cuentan con un
+servicio industrial de Windy como su principal fuente de información
+meteorológica. Naturalmente, tienen internet por satélite.
 
-In front of the bridge, in the open air, we view a platform with 1.5 meter
-wheels for controlling the helm. We ask, "Do you use those?" He says, "Yes.
-They are the only means for controlling the ship." There is no autopilot. The
-students man the helm twenty-four seven while underway. I'm still skeptical.
-I wonder if he's putting us on.
+Frente al puente, al aire libre, vemos una plataforma con ruedas de 1,5 metros
+para controlar el timón. Le preguntamos: «¿Usan eso?». Él responde: «Sí. Son el
+único medio para controlar el barco». No hay piloto automático. Los estudiantes
+se turnan en el timón las veinticuatro horas del día, los siete días de la
+semana, mientras el barco navega. Sigo siendo escéptico. Me pregunto si nos
+estará tomando el pelo.
 
-We end in a small lounge, the only area other than the crew berths that is
-reserved for the paid, professional crew. It is the teacher's lounge. This is
-the only place, Marcus tells us, where alcohol is permitted. He pulls some
-Becks beer out of a refrigerater under a counter. Becks is a sponsor, he says.
-There are even some bottles of non-alcoholic beer for me and for Mattias.
-Neither one of us can stand alcohol. Marcus has no such impediment.
-It's cold and tastes good. Marcus tells us sea stories.
+Terminamos en un pequeño salón, el único área, aparte de los camarotes de la
+tripulación, que está reservada para la tripulación profesional remunerada. Es
+la sala de profesores. Este es el único lugar, nos dice Marcus, donde se
+permite el alcohol. Saca unas cervezas Becks de un refrigerador debajo de una
+barra. Becks es un patrocinador, dice. Incluso hay algunas botellas de cerveza
+sin alcohol para mí y para Mattias. Ninguno de los dos soporta el alcohol.
+Marcus no tiene ese impedimento. Está fría y sabe bien. Marcus nos cuenta
+historias de mar.
 
-It was to be that I would depart from São Pedro the same day that Mattias
-departed from Mindelo. Then I fell ill that day. Mattias is a day and a half
-ahead of me. It feels all to the good that I was delayed, for me anyway,
-because he's seen a lot more weather than I have. Time will tell. Being
-Swedish, he doesn't need a visa to visit Brasil. He stopped at JoÃa Pessoa,
-on the bulge of the Brasil coast, halfway between Natal and Recife.
-
+Estaba previsto que yo partiera de São Pedro el mismo día que Mattias partió de
+Mindelo. Pero ese día me enfermé. Mattias me lleva un día y medio de ventaja.
+Me parece bien que me haya retrasado, al menos para mí, porque él ha enfrentado
+mucho más mal tiempo que yo. El tiempo lo dirá. Al ser sueco, no necesita visa
+para visitar Brasil. Se detuvo en João Pessoa, en el saliente de la costa
+brasileña, a mitad de camino entre Natal y Recife.
