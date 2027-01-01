@@ -23,6 +23,10 @@ muelle. Había corrientes y remolinos de viento que atravesaban la desembocadura
 de la bahía, incluyendo una zona con remolino de agua como los rápidos de un
 río. Me mantuve alejado.
 
+![Faro de Punta Machado, São Vicente, Cabo Verde](
+  {{ 'assets/images/2026/12SãoPedro/DCL_6526.JPG' | relative_url }}
+)
+
 Al rodear Ponta Machado, el viento volvió a soplar de proa. Allí, encaramado en
 un afloramiento rocoso de los acantilados, había un faro al que conducía un
 sendero a lo largo del acantilado, desde la playa de São Pedro. La gente lo
@@ -38,6 +42,10 @@ de la amura. Es posible, e incluso recomendable, fondear allí, en el extremo
 oeste de la playa. Ese lugar está expuesto a todo el viento que baja por este
 valle, alineado perfectamente con el viento predominante. La pendiente del
 terreno allí también es bastante pronunciada.
+
+![Ponta do Guincho, Baía de São Pedro, São Vicente, Cabo Verde](
+  {{ 'assets/images/2026/12SãoPedro/DCL_6530.JPG' | relative_url }}
+)
 
 Al otro lado de la bahía, en el extremo este, hay una zona algo protegida por
 una elevación del terreno, con un pueblo al pie de la colina, con vista a la
@@ -58,6 +66,10 @@ nudos, se cuenta con una ventaja de veinte nudos de velocidad aerodinámica
 incluso antes de comenzar el recorrido de despegue. Lo mismo ocurre con el
 aterrizaje. El viento resta veinte nudos a la velocidad respecto al suelo al
 tocar la pista.
+
+![Avión comenzando el recorrido de despegue, Baía de São Pedro](
+  {{ 'assets/images/2026/12SãoPedro/DCL_6532.JPG' | relative_url }}
+)
 
 Con el viento soplando siempre directamente por el valle, directamente por la
 pista, es un aeropuerto bien ubicado. Los aviones a reacción llegaban volando
@@ -103,6 +115,10 @@ Al día siguiente era el día en que tenía previsto partir. Me desperté con do
 de garganta y un fuerte dolor de cabeza. Me había resfriado de alguna manera
 por mi inusual actividad acuática. Dormí casi todo el día, tratando de
 recuperarme.
+
+![São Pedro, São Vicente, Cabo Verde](
+  {{ 'assets/images/2026/12SãoPedro/DCL_6538.JPG' | relative_url }}
+)
 
 ## Industria
 
@@ -168,6 +184,10 @@ nadaran. Varias embarcaciones salían y se amarraban en cadena, una tras otra.
 Alguien en la orilla silbaba cuando era hora de regresar por un nuevo grupo de
 nadadores.
 
+![Turistas nadando con las tortugas, Baía de São Pedro](
+  {{ 'assets/images/2026/12SãoPedro/DCL_6536.JPG' | relative_url }}
+)
+
 Los turistas se zambullían desde las embarcaciones para nadar y hacer esnórquel
 con las tortugas verdes. Los operadores de las embarcaciones colgaban escaleras
 por los costados para ayudar a la gente a subir y bajar de las embarcaciones.
@@ -181,8 +201,8 @@ dio una vuelta a mi alrededor, luego regresó. Más tarde, mientras estaba en la
 cubierta preparándome, se acercaron y me llamaron. Dando otra vuelta a mi
 alrededor, el hombre al timón me contó cómo había trabajado en lanchas de
 alquiler, que le gustaba mi lancha y me preguntó dónde podría conseguir una
-como esa. «¿Cuánto costaría una?»  «Bueno», les dije, «síganme». «Pueden
-comprarse este cuando ya no lo necesite».
+como esa. «¿Cuánto costaría una?»  «Bueno», les dije, «síganme». «Puede
+comprarse este cuando ya no lo necesito».
 
 Estaba claro que, cuanto más tiempo me quedara, más imperativo sería que
 interactuara con los lugareños. Se volvían más atrevidos con el tiempo. Estaba
